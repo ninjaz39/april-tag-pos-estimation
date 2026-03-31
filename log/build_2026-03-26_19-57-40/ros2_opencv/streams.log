@@ -1,0 +1,27 @@
+[0.426s] Invoking command in '/home/ninja/safmc_camera/src/ros2_opencv': PYTHONPATH=/home/ninja/safmc_camera/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ninja/safmc_camera/install/ros2_opencv/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_opencv build --build-base /home/ninja/safmc_camera/build/ros2_opencv/build install --record /home/ninja/safmc_camera/build/ros2_opencv/install.log --install-scripts $base/lib/ros2_opencv --single-version-externally-managed install_data
+[0.548s] /home/ninja/.local/lib/python3.8/site-packages/setuptools/dist.py:717: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.548s]   warnings.warn(
+[0.564s] running egg_info
+[0.564s] writing ../../build/ros2_opencv/ros2_opencv.egg-info/PKG-INFO
+[0.565s] writing dependency_links to ../../build/ros2_opencv/ros2_opencv.egg-info/dependency_links.txt
+[0.565s] writing entry points to ../../build/ros2_opencv/ros2_opencv.egg-info/entry_points.txt
+[0.565s] writing requirements to ../../build/ros2_opencv/ros2_opencv.egg-info/requires.txt
+[0.565s] writing top-level names to ../../build/ros2_opencv/ros2_opencv.egg-info/top_level.txt
+[0.567s] reading manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'
+[0.568s] writing manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'
+[0.568s] running build
+[0.568s] running build_py
+[0.568s] copying ros2_opencv/cameraSubscriber.py -> /home/ninja/safmc_camera/build/ros2_opencv/build/lib/ros2_opencv
+[0.568s] running install
+[0.569s] running install_lib
+[0.570s] copying /home/ninja/safmc_camera/build/ros2_opencv/build/lib/ros2_opencv/cameraSubscriber.py -> /home/ninja/safmc_camera/install/ros2_opencv/lib/python3.8/site-packages/ros2_opencv
+[0.571s] byte-compiling /home/ninja/safmc_camera/install/ros2_opencv/lib/python3.8/site-packages/ros2_opencv/cameraSubscriber.py to cameraSubscriber.cpython-38.pyc
+[0.571s] running install_data
+[0.571s] running install_egg_info
+[0.572s] removing '/home/ninja/safmc_camera/install/ros2_opencv/lib/python3.8/site-packages/ros2_opencv-0.0.0-py3.8.egg-info' (and everything under it)
+[0.572s] Copying ../../build/ros2_opencv/ros2_opencv.egg-info to /home/ninja/safmc_camera/install/ros2_opencv/lib/python3.8/site-packages/ros2_opencv-0.0.0-py3.8.egg-info
+[0.573s] running install_scripts
+[0.585s] Installing publisher_node script to /home/ninja/safmc_camera/install/ros2_opencv/lib/ros2_opencv
+[0.585s] Installing subscriber_node script to /home/ninja/safmc_camera/install/ros2_opencv/lib/ros2_opencv
+[0.586s] writing list of installed files to '/home/ninja/safmc_camera/build/ros2_opencv/install.log'
+[0.598s] Invoked command in '/home/ninja/safmc_camera/src/ros2_opencv' returned '0': PYTHONPATH=/home/ninja/safmc_camera/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ninja/safmc_camera/install/ros2_opencv/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_opencv build --build-base /home/ninja/safmc_camera/build/ros2_opencv/build install --record /home/ninja/safmc_camera/build/ros2_opencv/install.log --install-scripts $base/lib/ros2_opencv --single-version-externally-managed install_data
